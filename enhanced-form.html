@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — Flavian Mwaura Njoora</title>
+</head>
+<body>
+
+  <header>
+    <h1>About Me — Flavian Mwaura Njoora</h1>
+    <p>This page showcases my background, skills, interests, and a contact form using semantic HTML5 elements and built-in validation.</p>
+  </header>
+
+  <section>
+    <h2>Overview</h2>
+    <p>I’m a computer science graduate from Egerton University with a passion for game engine development, graphics programming, and web technologies. I enjoy blending technical depth with creative storytelling and mentoring others through clear, accessible explanations.</p>
+  </section>
+
+  <section>
+    <h2>Objectives</h2>
+    <ul>
+      <li>Design scalable, modular systems using C++ and DirectX</li>
+      <li>Build accessible, SEO-friendly web content with semantic HTML</li>
+      <li>Rebuild codebases for clarity and maintainability</li>
+      <li>Teach and mentor through technical documentation and AI prompt engineering</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Proficiency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>C++, DirectX, OpenGL</td>
+          <td>Advanced</td>
+        </tr>
+        <tr>
+          <td>HTML5, Next.js, Tailwind</td>
+          <td>Proficient</td>
+        </tr>
+        <tr>
+          <td>Python, SQL</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Debugging & Refactoring</td>
+          <td>proficient</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Media Gallery</h2>
+    <figure>
+      <img src="assets/creative.jpg" width="400" height="auto" alt="Creative Coding" />
+      <figcaption>Exploring the intersection of code, spark and Beauty</figcaption>
+    </figure>
+    <audio controls>
+      <source src="assets/pop.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <video width="400" controls>
+      <source src="assets/tom and jerry.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section>
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Reach Out</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Your Name" autocomplete="name" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <label for="topic">Topic of Interest:</label>
+        <select id="topic" name="topic" required>
+          <option value="">--Select--</option>
+          <option value="Game Engines">Game Engines</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Mentorship">Mentorship</option>
+        </select>
+
+        <label for="subscribe">Subscribe to updates:</label>
+        <input type="checkbox" id="subscribe" name="subscribe" />
+      </fieldset>
+
+      <input type="submit" value="Send Message" />
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 About Me — Flavian Mwaura Njoora</p>
+  </footer>
+
+</body>
+</html>
